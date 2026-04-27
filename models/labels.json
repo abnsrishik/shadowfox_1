@@ -1,0 +1,20 @@
+{
+  "dataset": "CIFAR-10",
+  "image_size": [
+    32,
+    32
+  ],
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "note": "The CIFAR-10 automobile class can be used as the car tag."
+}
